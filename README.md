@@ -247,6 +247,7 @@ Projects exploring the security boundary, threat models, and isolation guarantee
 - [zickgraf-ai/agentic-press](https://github.com/zickgraf-ai/agentic-press) - Reference architecture for secure agentic AI development: MCP injection filtering, audit logging, and more.
 - [kiview/you-gotta-keep-the-dogs-away](https://github.com/kiview/you-gotta-keep-the-dogs-away) - Demo code for the JCon 2026 talk "You Gotta Keep the Dogs Away" - sandboxing a malicious MCP server.
 - [sebbmn/secure-hermes-sandbox](https://github.com/sebbmn/secure-hermes-sandbox) - Hermes agent in `sbx` with a web-search proxy sanitizer and Firecrawl.
+- [tenuo-ai/guestpass](https://github.com/tenuo-ai/guestpass) - 🆕 `@tenuo/guestpass` lets an agent in the sandbox use listed files, exact commands, and local tools on the machine that holds the logins. The logins stay on that machine. The balanced policy blocks the relays and the pairing lookup until `sbx policy allow network --protocol tcp,udp '**.iroh.link'` and `sbx policy allow network --protocol tcp guest.tenuo.ai`. Then `guestpass pair` on that machine and `guestpass join` in the sandbox.
 
 ## 📚 Guides & Tutorials
 
