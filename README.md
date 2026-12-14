@@ -559,6 +559,23 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [enriquedacostacambio/wireguard-client-sbx-mixin](https://github.com/enriquedacostacambio/wireguard-client-sbx-mixin) — Docker Sandbox WireGuard client mixin (wireguard-go; userspace). _Maturity: 0⭐, not fork. Security: n/a. Auto-added 2026-11-21, unreviewed._
 - [enriquedacostacambio/resolvconf-sbx-mixin](https://github.com/enriquedacostacambio/resolvconf-sbx-mixin) — Docker Sandbox resolvconf mixin (openresolv). _Maturity: 0⭐, not fork. Security: n/a. Auto-added 2026-11-21, unreviewed._
 
+- [1offdev/herdr-docker-sbx](https://github.com/1offdev/herdr-docker-sbx) — Docker Sandboxes for Herdr Desktop: manage sandboxes, network, ports, agents, secrets, MCP and skills. _Maturity: 0⭐, has releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [T-450/sbx-agents](https://github.com/T-450/sbx-agents) — Docker Sandboxes (sbx) kits for GitHub Copilot CLI: pinned binary, shared instructions, agents, skills and a command guard. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [azhukaudev/sbx-open-code-review](https://github.com/azhukaudev/sbx-open-code-review) — Open Code Review mixin kit for Docker Sandboxes (sbx). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [azhukaudev/sbx-vite-plus](https://github.com/azhukaudev/sbx-vite-plus) — Vite+ mixin kit for Docker Sandboxes (sbx). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [dboeckli/opencode-sandbox-kit](https://github.com/dboeckli/opencode-sandbox-kit) — Docker Sandbox Kit (kit-spec v3) for OpenCode, Claude Code, Mammouth Code, Mistral Vibe & Pi with MCP Gateway integration and pre-baked Java/Maven tooling. _Maturity: 3⭐, no releases. Security: proxy. Auto-added 2026-12-14, unreviewed._
+- [D3rAmigo/sandbox-manager](https://github.com/D3rAmigo/sandbox-manager) — Desktop app for Docker Sandboxes (sbx) on Windows, macOS and Linux: sandboxes, agent terminals, access keys, network rules. _Maturity: 1⭐, has releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [drungrin/paseo-sbx](https://github.com/drungrin/paseo-sbx) — Run each Paseo workspace's Claude and Codex agents in its own Docker Sandboxes microVM. _Maturity: 5⭐, has releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [kennethso168/docker-sbx-safe-opencode-kits](https://github.com/kennethso168/docker-sbx-safe-opencode-kits) — Docker Sandbox workload and mixin kits for OpenCode etc. with focus on security. _Maturity: 0⭐, has releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [marklechner/artex-sbx](https://github.com/marklechner/artex-sbx) — Pinned and sanitized version of ARTEX in a docker sandbox (sbx). _Maturity: 8⭐, no releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [noriix/sandboxed-local-ai-agent](https://github.com/noriix/sandboxed-local-ai-agent) — Architecture (Mermaid) & reproducibility guide for running DeepSeek Harness with a local LLM and Playwright CLI inside Docker Sandboxes (sbx). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [ppiova/docker-ai-for-beginners](https://github.com/ppiova/docker-ai-for-beginners) — A beginner course on running coding agents safely in Docker Sandboxes (sbx), in English and Spanish. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [ryanmercadante/pail](https://github.com/ryanmercadante/pail) — Native macOS app for Docker Sandboxes (sbx). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [sabotagebeats/docker-sandbox-mixins](https://github.com/sabotagebeats/docker-sandbox-mixins) — Docker Sandbox Language & Build Mixins (Kit v3): composable tool mixins that add Python, Node.js, and C/C++ build toolchains onto any sbx v3 agent workload without hitting Debian PEP 668 errors. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [shawonashraf/sbx-providers](https://github.com/shawonashraf/sbx-providers) — CRUD CLI for managing Docker Sandboxes (sbx) custom model providers. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [t1/sbx-pi](https://github.com/t1/sbx-pi) — sbx (Docker Sandbox) with a pi agent and tdder plugins. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+- [tbwiik/sbx-kits](https://github.com/tbwiik/sbx-kits) — Docker Sandboxes (sbx) mixin kits for coding agents on GitHub-hosted Python projects such as ert. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-14, unreviewed._
+
 ## sbx Cheatsheet
 
 Quick reference for `sbx` - safe, isolated environments for AI agents.
