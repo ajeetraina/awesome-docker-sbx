@@ -560,6 +560,140 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [enriquedacostacambio/wireguard-client-sbx-mixin](https://github.com/enriquedacostacambio/wireguard-client-sbx-mixin) — Docker Sandbox WireGuard client mixin (wireguard-go; userspace). _Maturity: 0⭐, not fork. Security: n/a. Auto-added 2026-11-21, unreviewed._
 - [enriquedacostacambio/resolvconf-sbx-mixin](https://github.com/enriquedacostacambio/resolvconf-sbx-mixin) — Docker Sandbox resolvconf mixin (openresolv). _Maturity: 0⭐, not fork. Security: n/a. Auto-added 2026-11-21, unreviewed._
 
+- [ChristopherBull/plasma-sbx-monitor](https://github.com/ChristopherBull/plasma-sbx-monitor) — Lightweight KDE Plasma 6 widget showing how many Docker Sandboxes (sbx) are running, with their allocated CPUs, memory and ports. _Maturity: 0⭐, 6 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [st0w/sbx-omnigent-launcher](https://github.com/st0w/sbx-omnigent-launcher) — An sbx provider for Omnigent: run each Omnigent agent in its own isolated Docker Sandbox microVM, with a declarative pipeline layer. _Maturity: 1⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [TeqquilaSunset/sbx-studio](https://github.com/TeqquilaSunset/sbx-studio) — Graphical application for Docker Sandboxes (sbx): images, builds, templates, sandboxes and launching AI agents (Electron + React + FastAPI). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [shelajev/sessionize-sbx-kit](https://github.com/shelajev/sessionize-sbx-kit) — Docker Sandbox kit: review saved Sessionize talks with Codex. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [ppiova/docker-ai-for-beginners](https://github.com/ppiova/docker-ai-for-beginners) — Beginner course on running coding agents safely in Docker Sandboxes (sbx), in English and Spanish. _Maturity: 1⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [abrose/sbx-kit-gitlab](https://github.com/abrose/sbx-kit-gitlab) — Docker Sandboxes kit: git over SSH and glab for one GitLab host, token kept outside the sandbox. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2026-12-18, unreviewed._
+
+- [abrose/sbx-kit-atlassian](https://github.com/abrose/sbx-kit-atlassian) — Docker Sandboxes kit: acli and twg for one or two Atlassian Cloud sites, API token kept outside the sandbox. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2026-12-18, unreviewed._
+
+- [dboeckli/opencode-sandbox-kit](https://github.com/dboeckli/opencode-sandbox-kit) — Docker Sandbox Kit (kit-spec v3) for OpenCode, Claude Code, Mammouth Code, Mistral Vibe & Pi with MCP Gateway and Java/Maven tooling. _Maturity: 3⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [abrose/sbx-utils](https://github.com/abrose/sbx-utils) — Agent skill and tools that put a project on Docker Sandboxes (sbx): one sandbox per task. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [piebeach/sbx-voice](https://github.com/piebeach/sbx-voice) — Claude Code /voice in Docker Sandboxes (sbx) on Windows. _Maturity: 0⭐, 2 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [wuuhaod/claude-smg](https://github.com/wuuhaod/claude-smg) — Local mihomo gateway container for Docker Sandboxes (sbx) with MetaCubeXD UI and sandbox DNS/UDP/IPv6 isolation kit. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [simonferquel/sbx-gha](https://github.com/simonferquel/sbx-gha) — GitHub Action virtual runner that uses Docker Cloud Sandboxes and kits for a scalable runner fleet. _Maturity: 1⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [avoinea/sbx-anthropic-claude](https://github.com/avoinea/sbx-anthropic-claude) — Docker Sandboxes (sbx) kit: Claude Code with Plone/Node/Python/T3 Code toolchain. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [zeezali/docker-sbx-templates](https://github.com/zeezali/docker-sbx-templates) — Personal collection of kits for Docker Sandboxes. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [t1/sbx-pi](https://github.com/t1/sbx-pi) — sbx (Docker Sandbox) with a Pi agent and tdder plugins. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [pavlov-net/sbx-tools](https://github.com/pavlov-net/sbx-tools) — Docker Sandboxes kits: CLI tools, Rust, Python and Socket Firewall. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [mgoericke/javamark-agent-sandbox](https://github.com/mgoericke/javamark-agent-sandbox) — IntelliJ plugin & web UI for Docker Sandboxes (sbx): run AI coding agents isolated in microVMs, connected to your IDE via filtered MCP. _Maturity: 0⭐, 4 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [mathieu-benoit/sbx-lab](https://github.com/mathieu-benoit/sbx-lab) — Hands-on lab to go through the concepts and features of Docker Sandboxes with GitHub Copilot. _Maturity: 1⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [D3rAmigo/sandbox-manager](https://github.com/D3rAmigo/sandbox-manager) — Desktop app for Docker Sandboxes (sbx) on Windows, macOS and Linux: sandboxes, agent terminals, access keys, network rules. _Maturity: 2⭐, 18 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [ricardodantas/sbx-tools](https://github.com/ricardodantas/sbx-tools) — Toolkit for AI coding agents in Docker Sandboxes (sbx): config and MCP servers in the sandbox, mise toolchain kit, extra agent templates. _Maturity: 0⭐, 56 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [kennethso168/docker-sbx-safe-opencode-kits](https://github.com/kennethso168/docker-sbx-safe-opencode-kits) — Docker Sandbox workload and mixin kits for OpenCode with a focus on security. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [mathieu-benoit/sbx-vscode](https://github.com/mathieu-benoit/sbx-vscode) — Experimental kit to run VS Code directly from within a Docker Sandbox. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [govuk-once/govuk-chat-v2-sbx-env](https://github.com/govuk-once/govuk-chat-v2-sbx-env) — Docker SBX Sandbox for developing GOV.UK Chat V2 with Claude. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [erik-docker/sbx-kits-demo](https://github.com/erik-docker/sbx-kits-demo) — Docker Sandboxes (sbx) kits demo: a Java, Maven and Node toolchain. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [tbwiik/sbx-kits](https://github.com/tbwiik/sbx-kits) — Docker Sandboxes (sbx) mixin kits for coding agents on GitHub-hosted Python projects. _Maturity: 1⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [ContainerSecurity-dev/ruintan](https://github.com/ContainerSecurity-dev/ruintan) — Cross-platform desktop UI for Docker Sandboxes (sbx), Ubuntu first. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [1offdev/herdr-docker-sbx](https://github.com/1offdev/herdr-docker-sbx) — Docker Sandboxes for Herdr Desktop: manage sandboxes, network, ports, agents, secrets, MCP and skills. _Maturity: 0⭐, 5 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [cloudsmith-io/cloudsmith-sbx-kits](https://github.com/cloudsmith-io/cloudsmith-sbx-kits) — Docker Sandboxes kits that make Cloudsmith the package source for an agent sandbox. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [Mikael-Gustavsson/sbx-i-wsl](https://github.com/Mikael-Gustavsson/sbx-i-wsl) — Docker Sandboxes (sbx) in WSL2: instructions, network policy and agent instructions. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [cdupuis/sbx-ahp](https://github.com/cdupuis/sbx-ahp) — AHP gateway for local Docker Sandboxes. _Maturity: 1⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [azhukaudev/sbx-open-code-review](https://github.com/azhukaudev/sbx-open-code-review) — Open Code Review mixin kit for Docker Sandboxes (sbx). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [odonnell-anthony/pi-agent-kit](https://github.com/odonnell-anthony/pi-agent-kit) — Docker Sandboxes v3 kit: run the Pi coding agent in an isolated microVM with proxy-managed credentials. _Maturity: 1⭐, 29 release(s). Security: proxy. Auto-added 2026-12-18, unreviewed._
+
+- [alinush/sbx-antigravity](https://github.com/alinush/sbx-antigravity) — Docker Sandboxes (sbx) kit for running Google's Antigravity CLI (agy). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [ryanmercadante/pail](https://github.com/ryanmercadante/pail) — Native macOS app for Docker Sandboxes (sbx). _Maturity: 0⭐, 6 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [harindaka/sbx-vscode-commandcode](https://github.com/harindaka/sbx-vscode-commandcode) — Docker Sandbox Kit that installs VS Code and the Command Code extension into the Docker sandbox. _Maturity: 0⭐, 12 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [juliandevelops/sbx_kits](https://github.com/juliandevelops/sbx_kits) — sbx kits for docker sandbox mixin configuration. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [methanoya/sbx-github-runner](https://github.com/methanoya/sbx-github-runner) — Run your local Docker sandbox (sbx) as a GitHub Action runner. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [abrose/sbx-kit-playwright](https://github.com/abrose/sbx-kit-playwright) — Docker Sandboxes kit: headless Chromium for the sandbox agent through the Playwright MCP server inside the VM. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [CamielYang/sbx-rust-tui](https://github.com/CamielYang/sbx-rust-tui) — Reimagined terminal UI (TUI) for easily managing Docker Sandboxes. _Maturity: 1⭐, 2 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [exhumea/sbx-opencode-env](https://github.com/exhumea/sbx-opencode-env) — Helper scripts and default environment for OpenCode on Docker sandboxes. _Maturity: 2⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [scoulet/sbx-skill-gate](https://github.com/scoulet/sbx-skill-gate) — CI admission gate for Agent Skills, built on Docker Sandboxes (sbx). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [ruhnu/ruhnu-sbx](https://github.com/ruhnu/ruhnu-sbx) — Docker sandbox kit (sbx) for running Claude Code on the ruhnu cdoc2 forks. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [avoinea/sbx-gemini-agy](https://github.com/avoinea/sbx-gemini-agy) — Docker Sandboxes (sbx) v3 workload for Google Antigravity CLI (agy). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [daliendev/sbx-policy](https://github.com/daliendev/sbx-policy) — Project-level network allowlist manager for Docker Sandboxes. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [jasonz-ncc42/dsh-sbx](https://github.com/jasonz-ncc42/dsh-sbx) — Docker Sandboxes as DeepSeek Harness execution hosts: every sbx sandbox becomes a host. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [jx887/docker-sbx-gui](https://github.com/jx887/docker-sbx-gui) — Native macOS GUI for Docker Sandboxes (sbx): network rules, approvals, activity and settings. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [azhukaudev/sbx-vite-plus](https://github.com/azhukaudev/sbx-vite-plus) — Vite+ mixin kit for Docker Sandboxes (sbx). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [Makepad-fr/sbxctl](https://github.com/Makepad-fr/sbxctl) — Go CLI and library for local and SSH Docker Sandboxes contexts. _Maturity: 2⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [shelajev/sbx-browser-kits](https://github.com/shelajev/sbx-browser-kits) — Browser kits for Docker Sandboxes. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [lohn/sbx-kits](https://github.com/lohn/sbx-kits) — Docker Sandboxes kits adding fonts, Blender, browser libraries and persistent prompt history to Debian 13 workloads (all mixins). _Maturity: 0⭐, 20 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [bmoffatt/sbx-kits](https://github.com/bmoffatt/sbx-kits) — My sbx (Docker Sandboxes) kits, one directory per kit. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [qunm00/sbx-llm-wiki-kit](https://github.com/qunm00/sbx-llm-wiki-kit) — Docker Sandbox (sbx) kit that runs the Pi coding agent against a hosted model for an LLM-maintained wiki. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [qunm00/sbx-pi-kit](https://github.com/qunm00/sbx-pi-kit) — Docker Sandbox kit for running the Pi coding agent. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [qunm00/sbx-pi-template](https://github.com/qunm00/sbx-pi-template) — Minimal Docker image for running the Pi coding agent inside a Docker Sandbox (sbx). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [qunm00/sbx-llm-wiki-template](https://github.com/qunm00/sbx-llm-wiki-template) — Image for running the Pi agent inside a Docker Sandbox (sbx) for an LLM-maintained wiki. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [ooutofmind/sbx-java-mixin](https://github.com/ooutofmind/sbx-java-mixin) — Codex with Java: Docker's official Codex workload plus a Java mixin (Eclipse Temurin JDK 25/27) for the sandbox. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [jwbonnell/nightshift](https://github.com/jwbonnell/nightshift) — Runs a design spec overnight: Claude Code works through it in an sbx sandbox, one commit per iteration. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [govuk-one-login/ai-sandbox](https://github.com/govuk-one-login/ai-sandbox) — Run AI agents safely in a MicroVM with sbx. _Maturity: 8⭐, 8 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [korableg/musher](https://github.com/korableg/musher) — Framework for running autonomous AI agents in isolated Docker Sandboxes. _Maturity: 1⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [docker-studio/narwhal](https://github.com/docker-studio/narwhal) — Mac app where coding agents do work for you, each in its own Docker Sandbox. _Maturity: 16⭐, 12 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [docker-studio/narwhal-streamdeck](https://github.com/docker-studio/narwhal-streamdeck) — Narwhal on Elgato Stream Deck: open sessions and see your Docker Sandboxes. _Maturity: 1⭐, 1 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [dmrtnv/stepwright](https://github.com/dmrtnv/stepwright) — Unattended PR pipeline: Claude Code plans, codes and reviews each step in a Docker Sandboxes microVM. _Maturity: 1⭐, 15 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [shelajev/obscura-sbx-kit](https://github.com/shelajev/obscura-sbx-kit) — Obscura browser kits for Docker Sandboxes. _Maturity: 0⭐, 1 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [aartintelligent/docker-sandbox](https://github.com/aartintelligent/docker-sandbox) — Typed async Rust client for the sandboxd socket of Docker Sandboxes (sbx). _Maturity: 0⭐, 19 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [aartintelligent/fastsandbox](https://github.com/aartintelligent/fastsandbox) — Run code and coding agents in throw-away Docker Sandboxes from Python. _Maturity: 0⭐, 6 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [karu31/agent-sandboxes](https://github.com/karu31/agent-sandboxes) — Run Claude Code agents in Docker Sandboxes: one isolated microVM per repo with a repo-scoped GitHub token. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-18, unreviewed._
+
+- [JakobBonhoeffer/dsh-sbx-client](https://github.com/JakobBonhoeffer/dsh-sbx-client) — Electron desktop client for a DeepSeek Harness web UI running in a Docker Sandbox. _Maturity: 0⭐, 1 release(s). Security: n/a. Auto-added 2026-12-18, unreviewed._
+
 ## sbx Cheatsheet
 
 Quick reference for `sbx` - safe, isolated environments for AI agents.
