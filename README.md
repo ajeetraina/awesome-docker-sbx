@@ -854,6 +854,18 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [ypxing/sbx-agent-kits](https://github.com/ypxing/sbx-agent-kits) — Stackable kits for Claude Code, Codex, Copilot, Pi and Cursor. _Maturity: 0⭐. Security: proxy. Added 2026-12-24, unreviewed._
 - [zaubermaerchen/sbx-kits](https://github.com/zaubermaerchen/sbx-kits) — Personal v3 mixin kits (Japanese). _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
 
+- [shelajev/ibm-bob-sbx-kit](https://github.com/shelajev/ibm-bob-sbx-kit) — Community kit that runs IBM's Bob Shell coding agent in Docker Sandboxes; the BOB_API_KEY is saved once on the host and injected into the sandbox via the sbx secret proxy. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2026-12-24, unreviewed._
+- [sk-shiven/Project_Ironcage](https://github.com/sk-shiven/Project_Ironcage) — Docker Sandbox (sbx) AI governance and red-team harness. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-24, unreviewed._
+- [tomhoad/pi-sbx](https://github.com/tomhoad/pi-sbx) — A sandbox built on sbx for the Pi coding agent. _Maturity: 1⭐, no releases. Security: n/a. Auto-added 2026-12-24, unreviewed._
+- [Nikcio-labs/sandy](https://github.com/Nikcio-labs/sandy) — Desktop app for Docker Sandboxes. _Maturity: 4⭐, 9 release(s). Security: n/a. Auto-added 2026-12-24, unreviewed._
+- [ChrisLasar/pi-sandbox-dev-workflow](https://github.com/ChrisLasar/pi-sandbox-dev-workflow) — German-language agentic workflow for running the Pi coding agent in sbx sandboxes. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-24, unreviewed._
+- [ton-An/my-sbx-setup](https://github.com/ton-An/my-sbx-setup) — Personal sbx experiments and setup notes. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-24, unreviewed._
+- [holygrolli/orca-sbx](https://github.com/holygrolli/orca-sbx) — Orca v2 plugin that launches isolated Docker Sandboxes (sbx) sessions per workspace; credentials handled via `sbx secret set` / the host proxy. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2026-12-24, unreviewed._
+- [gleison-touch/touch-sbx](https://github.com/gleison-touch/touch-sbx) — Docker Sandbox kit (mixin) for Touch projects (Java 8, Maven, Chromium); the sandbox proxy injects passwords so they never enter the VM. Installer uses `curl | bash`. _Maturity: 0⭐, 7 release(s). Security: proxy. Auto-added 2026-12-24, unreviewed._
+- [jdewinne/coder-sbx](https://github.com/jdewinne/coder-sbx) — Docker sandbox (sbx) environment running Coder on a single-node k0s cluster, layering kits via sbxenv.yaml. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-24, unreviewed._
+- [oskarskog/pi-sbx](https://github.com/oskarskog/pi-sbx) — Docker Sandboxes template and agent kit for the Pi coding agent. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-24, unreviewed._
+- [Cu1ii/sbx-configuration](https://github.com/Cu1ii/sbx-configuration) — sbx configuration repo that runs sbxenv.yaml files (base, agy-shell, playwright) via `sbx env run`. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-24, unreviewed._
+
 ## sbx Cheatsheet
 
 Quick reference for `sbx` - safe, isolated environments for AI agents.
