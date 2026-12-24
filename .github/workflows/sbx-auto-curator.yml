@@ -132,6 +132,18 @@ jobs:
           docker agent run --yolo ./workflow/auto-curator-agent/sbx-curator.yaml \
             "${{ steps.prompt.outputs.prompt }}"
 
+      # The agent can finish "successfully" even when it could not open its PR.
+      - name: Fail if discoveries have no pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for branch in $(git branch --list 'curator/discoveries-*' --format='%(refname:short)'); do
+            if [ "$(gh pr list --head "$branch" --state all --json number --jq length)" = "0" ]; then
+              echo "::error::No pull request for $branch. Check that GH_PAT has Pull requests: write."
+              exit 1
+            fi
+          done
+
       - name: Summary
         if: always()
         run: |

@@ -142,6 +142,10 @@ agents:
         dumps.
       - Generic AI videos with no clear sbx relevance.
       - Dead links: if a repo 404s or the API returns null, skip it.
+      - Non-public repositories. Your token may see private or internal repos.
+        Pass `--visibility public` to every `gh search`, and add a repo only if
+        `gh api repos/<owner>/<name> --jq .visibility` prints `public`. Never
+        name a non-public repo in an issue, PR, commit or README.
       - Anything already present ANYWHERE in README.md (dedupe by URL).
 
       ## Workflow
@@ -170,7 +174,12 @@ agents:
       Do NOT commit directly to main. For each run that finds new entries,
       follow this exact flow using the `gh` CLI (authenticated via GH_TOKEN):
 
-      1. For EACH accepted new entry, open a tracking issue:
+      0. Before opening any issue, list what is already tracked:
+           gh issue list --state all --limit 1000 --search "curator: add in:title" --json number,title,state
+         Skip any candidate whose owner/name (case-insensitive) already has
+         a curator issue, open or closed. Never open a second issue for the
+         same entry. If every candidate is already tracked, open no issue.
+      1. For EACH accepted new entry that is not already tracked, open a tracking issue:
            gh issue create \
              --title "curator: add <owner/name or post title>" \
              --body "<one-line description + the proposed README entry line>" \
