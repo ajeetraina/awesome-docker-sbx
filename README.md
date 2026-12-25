@@ -853,6 +853,11 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [wmeints/omp-agent-kit](https://github.com/wmeints/omp-agent-kit) — oh-my-pi with local models. _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
 - [ypxing/sbx-agent-kits](https://github.com/ypxing/sbx-agent-kits) — Stackable kits for Claude Code, Codex, Copilot, Pi and Cursor. _Maturity: 0⭐. Security: proxy. Added 2026-12-24, unreviewed._
 - [zaubermaerchen/sbx-kits](https://github.com/zaubermaerchen/sbx-kits) — Personal v3 mixin kits (Japanese). _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
+- [deliciosoradha/jayah-sbx-kit](https://github.com/deliciosoradha/jayah-sbx-kit) — Versioned Docker Sandboxes v3 mixin packaging fail-closed skills for the Jayah COM catalog, safe SBX cloud operation, and read-only Radhikachain verification. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-25, unreviewed._
+- [siba-dev/warden](https://github.com/siba-dev/warden) — Terminal UI and launcher that runs an AI coding agent in Docker Sandboxes (sbx) from a saved project profile. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-25, unreviewed._
+- [hastimal/docker-openclaw-computer-access-lab](https://github.com/hastimal/docker-openclaw-computer-access-lab) — Security lab comparing Docker Sandboxes and Docker Hardened Images for securing autonomous OpenClaw agents. _Maturity: 1⭐, no releases. Security: n/a. Auto-added 2026-12-25, unreviewed._
+- [dwarakaprasad/agent-sandbox](https://github.com/dwarakaprasad/agent-sandbox) — sbxctl wrapper that creates ready-to-use Docker Sandboxes for Claude Code from a reusable profile, without baking in real credentials. _Maturity: 0⭐, 1 release(s). Security: n/a. Auto-added 2026-12-25, unreviewed._
+- [gene1wood/claude-playwright](https://github.com/gene1wood/claude-playwright) — Docker sandbox template extending docker/sandbox-templates:claude-code with Playwright and Chromium for browser access inside sbx. _Maturity: 1⭐, no releases. Security: n/a. Auto-added 2026-12-25, unreviewed._
 
 ## sbx Cheatsheet
 
