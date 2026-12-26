@@ -853,6 +853,8 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [wmeints/omp-agent-kit](https://github.com/wmeints/omp-agent-kit) — oh-my-pi with local models. _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
 - [ypxing/sbx-agent-kits](https://github.com/ypxing/sbx-agent-kits) — Stackable kits for Claude Code, Codex, Copilot, Pi and Cursor. _Maturity: 0⭐. Security: proxy. Added 2026-12-24, unreviewed._
 - [zaubermaerchen/sbx-kits](https://github.com/zaubermaerchen/sbx-kits) — Personal v3 mixin kits (Japanese). _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
+- [fivemk/sbx-kits](https://github.com/fivemk/sbx-kits) — Docker Sandbox v3 workload kit with T3 Code dependencies and mixin kits; ships a curl|bash install script. _Maturity: 0⭐, no releases. Security: n/a (curl|bash installer). Auto-added 2026-12-26, unreviewed._
+- [ngyuki/sbx-claude-channel](https://github.com/ngyuki/sbx-claude-channel) — stdio MCP server that lets Claude Code on the host exchange messages with an interactive Claude Code peer inside a Docker Sandbox (sbx) via tmux/socat. _Maturity: 0⭐, 2 release(s). Security: n/a. Auto-added 2026-12-26, unreviewed._
 
 ## sbx Cheatsheet
 
