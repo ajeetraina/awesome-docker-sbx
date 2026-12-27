@@ -854,6 +854,10 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [ypxing/sbx-agent-kits](https://github.com/ypxing/sbx-agent-kits) — Stackable kits for Claude Code, Codex, Copilot, Pi and Cursor. _Maturity: 0⭐. Security: proxy. Added 2026-12-24, unreviewed._
 - [zaubermaerchen/sbx-kits](https://github.com/zaubermaerchen/sbx-kits) — Personal v3 mixin kits (Japanese). _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
 
+- [alonbaron/harness](https://github.com/alonbaron/harness) — Unattended Claude Code build loop runner for Docker Sandboxes microVMs: per-stage `claude -p` runs with cost/time caps, a run ledger, and results delivered by git push only. _Maturity: 0⭐, 1 release. Security: proxy (GitHub token via `sbx secret set`). Auto-added 2026-12-27, unreviewed._
+- [deliciosoradha/jayah-sbx-kit](https://github.com/deliciosoradha/jayah-sbx-kit) — Docker Sandboxes v3 mixin kit with fail-closed skills for the Jayah COM catalog, SBX cloud preflight, and read-only Radhikachain verification; no credentials, volumes, or privileged capabilities; digest-pinned ghcr.io image (BSL 1.1). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-27, unreviewed._
+- [qw3r/pi-sbx-kit](https://github.com/qw3r/pi-sbx-kit) — Docker Sandboxes v3 workload kit based on `docker.io/sbx/shell` with Node.js and `file` preinstalled for the Pi coding agent's Node.js worker. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-27, unreviewed._
+- [seanh/opencode-state](https://github.com/seanh/opencode-state) — Docker Sandboxes mixin kit that persists OpenCode state (recent models, prompt history, TUI state, server password) in a per-sandbox volume so it survives sandbox removal. _Maturity: 0⭐, 1 release. Security: n/a. Auto-added 2026-12-27, unreviewed._
 ## sbx Cheatsheet
 
 Quick reference for `sbx` - safe, isolated environments for AI agents.
