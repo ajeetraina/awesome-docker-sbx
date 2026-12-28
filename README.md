@@ -853,6 +853,10 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [wmeints/omp-agent-kit](https://github.com/wmeints/omp-agent-kit) — oh-my-pi with local models. _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
 - [ypxing/sbx-agent-kits](https://github.com/ypxing/sbx-agent-kits) — Stackable kits for Claude Code, Codex, Copilot, Pi and Cursor. _Maturity: 0⭐. Security: proxy. Added 2026-12-24, unreviewed._
 - [zaubermaerchen/sbx-kits](https://github.com/zaubermaerchen/sbx-kits) — Personal v3 mixin kits (Japanese). _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
+- [nimeji/sbx-templates](https://github.com/nimeji/sbx-templates) — Docker sandbox templates for Claude Code and Codex, built and loaded into sbx via sbx template load. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-28, unreviewed._
+- [sahmadrizwan-blip/ple-pe-harness](https://github.com/sahmadrizwan-blip/ple-pe-harness) — Autonomous agent harness for the PLE physical-engineering benchmark with a Docker Cloud Sandboxes runner. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-28, unreviewed._
+- [HunGarY692571499/agent-harness-docker-computer](https://github.com/HunGarY692571499/agent-harness-docker-computer) — Agent harness with an isolated Docker micro-VM (sbx) and a browser-based Linux desktop UI. _Maturity: 0⭐, no releases (MVP skeleton). Security: n/a. Auto-added 2026-12-28, unreviewed._
+- [tosun-si/gcp-sandbox-kits](https://github.com/tosun-si/gcp-sandbox-kits) — Docker Sandbox kits and a host-side token broker for least-privilege BigQuery/GCS access from a sandboxed agent. _Maturity: 0⭐, no releases (pre-MVP). Security: proxy (host-minted short-lived tokens; no long-lived creds in VM). Auto-added 2026-12-28, unreviewed._
 
 ## sbx Cheatsheet
 
