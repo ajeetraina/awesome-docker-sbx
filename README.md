@@ -854,6 +854,16 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [ypxing/sbx-agent-kits](https://github.com/ypxing/sbx-agent-kits) — Stackable kits for Claude Code, Codex, Copilot, Pi and Cursor. _Maturity: 0⭐. Security: proxy. Added 2026-12-24, unreviewed._
 - [zaubermaerchen/sbx-kits](https://github.com/zaubermaerchen/sbx-kits) — Personal v3 mixin kits (Japanese). _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
 
+- [zubtsov/docker-sbx-my-pi](https://github.com/zubtsov/docker-sbx-my-pi) — Minimal Docker Sandbox Kit v3 (kind: set) for the Pi coding agent, based on docker.io/sbx/pi. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-29, unreviewed._
+- [zubtsov/docker-sbx-pi-web](https://github.com/zubtsov/docker-sbx-pi-web) — Docker Sandbox Kit v3 mixin that pre-installs @agegr/pi-web inside a Pi sandbox. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-29, unreviewed._
+- [zubtsov/host-browser-mcp](https://github.com/zubtsov/host-browser-mcp) — Host-side headful Chrome MCP server (Selenium + WebDriver BiDi) with a companion Docker Sandbox Kit v3 mixin. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-29, unreviewed._
+- [Teko012/docker-sbx-kits](https://github.com/Teko012/docker-sbx-kits) — Docker Sandboxes kits. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-29, unreviewed._
+- [harshG775/docker-sandbox-kits](https://github.com/harshG775/docker-sandbox-kits) — Reusable Docker Sandboxes setup with sbxenv.yaml and v3 mixin kits (e.g. a Blood language toolchain). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-29, unreviewed._
+- [rna2take/SbxMenu](https://github.com/rna2take/SbxMenu) — Mac menu-bar app that lets a user approve network access and AWS temporary-credential requests from agents running in Docker Sandboxes, mediated via MCP. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2026-12-29, unreviewed._
+- [ChloeQuignot/ai-pi-kit](https://github.com/ChloeQuignot/ai-pi-kit) — Docker Sandboxes kit for the Pi coding agent (pi.dev). _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-29, unreviewed._
+- [miran248/multica-sandbox](https://github.com/miran248/multica-sandbox) — One Docker Sandbox per run with Pi inside: the multica-pi-sbx launcher, a pinned host-built harness image, and specs/ADRs recording the contract. _Maturity: 0⭐, 5 release(s). Security: n/a. Auto-added 2026-12-29, unreviewed._
+- [dblock247/sbx-kits-old](https://github.com/dblock247/sbx-kits-old) — Docker Sandbox workloads kits. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-29, unreviewed._
+
 ## sbx Cheatsheet
 
 Quick reference for `sbx` - safe, isolated environments for AI agents.
