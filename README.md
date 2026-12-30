@@ -854,6 +854,21 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [ypxing/sbx-agent-kits](https://github.com/ypxing/sbx-agent-kits) — Stackable kits for Claude Code, Codex, Copilot, Pi and Cursor. _Maturity: 0⭐. Security: proxy. Added 2026-12-24, unreviewed._
 - [zaubermaerchen/sbx-kits](https://github.com/zaubermaerchen/sbx-kits) — Personal v3 mixin kits (Japanese). _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
 
+- [dinhkim/my-sbx-kit](https://github.com/dinhkim/my-sbx-kit) — Personal sandbox kits for `sbx` written as sandbox-kit v3 specs: persistent agent state, scoped SSH agent, network allowlist, and optional proxy-managed API keys. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2026-12-30, unreviewed._
+- [dblock247/sbx-kit-claude](https://github.com/dblock247/sbx-kit-claude) — v3 Docker Sandbox kit shipping Claude Code, the Ponytail plugin, and Node.js/.NET tooling; Anthropic key set via `sbx secret set` and injected by the sandbox proxy. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2026-12-30, unreviewed._
+- [dblock247/sbx-kit-pi](https://github.com/dblock247/sbx-kit-pi) — v3 Docker Sandbox kit for the Pi coding agent with Pi, Ponytail, subagents, web access, and MQTT extensions. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-30, unreviewed._
+- [ngyuki-sandbox/docker-sbx](https://github.com/ngyuki-sandbox/docker-sbx) — Japanese verification notes for Docker Sandboxes (sbx): basics, kits/mixins, sbxenv.yaml, credentials, templates, and parallel agents. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-30, unreviewed._
+- [p-hebert/sbx-tools](https://github.com/p-hebert/sbx-tools) — Host-controlled CLI toolkit that coordinates Docker Sandbox creation, clone-mode workspaces, Git transfer, agent config, and conversation backups for Codex and Claude. _Maturity: 1⭐, no releases. Security: n/a. Auto-added 2026-12-30, unreviewed._
+- [gleison/codex-sbx](https://github.com/gleison/codex-sbx) — Launcher to run Codex in a container inside a Docker Sandboxes microVM, with edits appearing on the host for review; Codex calls authenticated via the session proxy. Installs via `curl | bash`. _Maturity: 0⭐, 8 release(s). Security: proxy. Auto-added 2026-12-30, unreviewed._
+- [hakon-engelbrecht-ls/sbx-rex](https://github.com/hakon-engelbrecht-ls/sbx-rex) — Single-binary Go tool that finds (or creates) the `sbx` sandbox belonging to a checkout and attaches you to it. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-30, unreviewed._
+- [beardedtim/local-loop](https://github.com/beardedtim/local-loop) — `sbx` plus agy Epic Orchestrator with an airlock between a persistent epic sandbox and disposable verify/gate sandboxes. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-30, unreviewed._
+- [craigbojko/sbx-workbench](https://github.com/craigbojko/sbx-workbench) — Run Claude Code in Docker Sandboxes with your own plugins, skills, settings, memory, and MCP servers; includes a `claude-sbx` setup script. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-30, unreviewed._
+- [ChloeQuignot/ai-pi-kit](https://github.com/ChloeQuignot/ai-pi-kit) — Docker Sandboxes kit for the Pi coding agent (`kind: sandbox`), booting Docker's Pi image with provider credentials and a network allowlist. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-30, unreviewed._
+- [kaathewise/pi-sandbox](https://github.com/kaathewise/pi-sandbox) — sbx v3 workload kit for Pi wired into a host Herdr sidebar over SSH; Gemini key proxy-managed via `sbx secret set`. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2026-12-30, unreviewed._
+- [tutros/lathe](https://github.com/tutros/lathe) — Software factory built on sbxm that hands GitHub issues to agents in one Docker Sandbox per task, reviews their work, and opens pull requests. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-30, unreviewed._
+- [inematds/novo-docker](https://github.com/inematds/novo-docker) — PT/EN/ES guide to Docker Sandboxes resources: sbx microVM, three-tier network, proxy-managed keys, kits, AI governance, hardened images, and MCP Gateway. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2026-12-30, unreviewed._
+
+
 ## sbx Cheatsheet
 
 Quick reference for `sbx` - safe, isolated environments for AI agents.
