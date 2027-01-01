@@ -853,6 +853,12 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [wmeints/omp-agent-kit](https://github.com/wmeints/omp-agent-kit) — oh-my-pi with local models. _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
 - [ypxing/sbx-agent-kits](https://github.com/ypxing/sbx-agent-kits) — Stackable kits for Claude Code, Codex, Copilot, Pi and Cursor. _Maturity: 0⭐. Security: proxy. Added 2026-12-24, unreviewed._
 - [zaubermaerchen/sbx-kits](https://github.com/zaubermaerchen/sbx-kits) — Personal v3 mixin kits (Japanese). _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
+- [conoscenza-no/sbx](https://github.com/conoscenza-no/sbx) — Kits for Docker Sandboxes (sbx): claude-dotnet (.NET/Aspire/Azure/GitHub CLI/Playwright) and t3-server, consumable via `sbx run --kit git+`. _Maturity: 0⭐, no releases. Security: n/a. Auto-added 2027-01-01, unreviewed._
+- [JLugagne/perithek](https://github.com/JLugagne/perithek) — Native Zig terminal wrapper that runs claude/opencode inside an sbx microVM, with live network approvals, secrets over stdin, folder mounts and a docked VM shell. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2027-01-01, unreviewed._
+- [jorgepvenegas/pocket-agent](https://github.com/jorgepvenegas/pocket-agent) — Autonomous pi agents in isolated sbx microVMs with a mobile-first PWA chat UI; host gh token and UNSLOTH key bound via `sbx secret`, never inside the VM. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2027-01-01, unreviewed._
+- [josephthf/sbx-harness-kits](https://github.com/josephthf/sbx-harness-kits) — Personal sbx v2 spec.yaml kits that run agent harnesses in microVMs; credentials injected host-side via the proxy so API keys never enter the sandbox. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2027-01-01, unreviewed._
+- [mumez/st-sbx-kit](https://github.com/mumez/st-sbx-kit) — Run the st coding agent in a Docker Sandbox (sbx/pi image); provider keys stay on the host via `sbx secret set`, sandbox sees placeholders. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2027-01-01, unreviewed._
+- [hermesdt/sbx-agy](https://github.com/hermesdt/sbx-agy) — Minimal sbx v3 workload kit for Google Antigravity CLI on the hardened sbx/shell image; host-side proxy-managed OAuth, real tokens stay on the host. _Maturity: 0⭐, 1 release. Security: proxy. Auto-added 2027-01-01, unreviewed._
 
 ## sbx Cheatsheet
 
