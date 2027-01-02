@@ -317,6 +317,10 @@ Opinion, analysis, and hands-on reports.
 - [Running AI agents safely in a microVM using Docker sandbox](https://andrewlock.net/running-ai-agents-safely-in-a-microvm-using-docker-sandbox/) - Andrew Lock on network policies, direct vs. branch git modes, and the practical implications of `--dangerously-skip-permissions`.
 - [Docker Sandboxes (sbx) Quick Start](https://pageai.pro/blog/docker-sandboxes-sbx-quick-start) - The three workflow patterns that separate "tried it once" from "use it daily," including non-interactive prompt runs.
 - [How Safe Is Docker Sandbox? Testing AI Agents with Java](https://rabauer.dev/blog/docker-sbx) - Johannes Rabauer and Kevin Wittek (Docker) put `sbx` through its paces against a deliberately vulnerable Java/Maven project designed to leak credentials - covering credential proxying, Docker-in-Docker (Testcontainers), port forwarding, and local LLMs via Docker Model Runner.
+- [Agents at Your Fingertips: My Claude Code Setup with Docker Sandboxes](https://dev.to/crionuke/agents-at-your-fingertips-my-claude-code-setup-with-docker-sandboxes-3330) - A personal Claude Code setup built on sandboxes. (Dec 2026)
+- [The Consent Prompt Was Honest. Nothing Read the Answer: CVE-2026-136998](https://dev.to/dohyeontech/the-consent-prompt-was-honest-nothing-read-the-answer-cve-2026-136998-in-docker-sandboxes-3l6f) - How a tampered kit could make the host proxy send a real API key to an attacker; fixed in v0.55.0. (Dec 2026)
+- [Docker Sandboxes CVE-2026-136998: Running a Tampered Third-Party Agent Kit Can Leak Credentials](https://dev.to/anoymask/docker-sandboxes-cve-2026-136998-running-a-tampered-third-party-agent-kit-can-leak-credentials-2elf) - Summary of the same vulnerability. (Dec 2026)
+- [126,195 Docker management matches do not measure Sandboxes kit trust](https://dev.to/sloanewinterbourne/126195-docker-management-matches-do-not-measure-sandboxes-kit-trust-h1c) - On judging whether a kit can be trusted.
 - [The Longest SBX Cheat Sheet](https://dev.to/docker/the-longest-sbx-cheat-sheet-docker-sandboxes-for-yalda-25i1) - Command-by-command reference. (Dec 2026)
 - [Docker Sandboxes on Ubuntu: Claude Code, Codex, OpenCode](https://computingforgeeks.com/docker-sandboxes-sbx-ubuntu/) - Ubuntu install and agent setup. (Dec 2026)
 - [Run Docker Sandboxes in CI](https://collabnix.com/docker-sandboxes-ci-headless-sbx-exit-codes-json-output/) - Headless login, clone-mode agent jobs, exit codes and JSON output. (Nov 2026)
@@ -853,6 +857,63 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [wmeints/omp-agent-kit](https://github.com/wmeints/omp-agent-kit) — oh-my-pi with local models. _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
 - [ypxing/sbx-agent-kits](https://github.com/ypxing/sbx-agent-kits) — Stackable kits for Claude Code, Codex, Copilot, Pi and Cursor. _Maturity: 0⭐. Security: proxy. Added 2026-12-24, unreviewed._
 - [zaubermaerchen/sbx-kits](https://github.com/zaubermaerchen/sbx-kits) — Personal v3 mixin kits (Japanese). _Maturity: 0⭐. Security: n/a. Added 2026-12-24, unreviewed._
+- [ajeetraina/find-sbxenv-yaml](https://github.com/ajeetraina/find-sbxenv-yaml) — Curated index of public repos that commit an `sbxenv.yaml`, with a regenerate script. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [aivatoglou/opencode-session-backup](https://github.com/aivatoglou/opencode-session-backup) — Hourly backups of opencode sessions and config for sbx users, with retention and one-prompt restore. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [alonbaron/harness](https://github.com/alonbaron/harness) — Runs a Claude Code build loop unattended in sandbox microVMs, with cost/time caps and a run ledger. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [arquizade/sbx-kit](https://github.com/arquizade/sbx-kit) — Create a sandbox with your dev tools installed, usable from a browser or the terminal. _Maturity: 2⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [beardedtim/local-loop](https://github.com/beardedtim/local-loop) — sbx-backed sandboxes for agentic loop engineering. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [ChloeQuignot/ai-pi-kit](https://github.com/ChloeQuignot/ai-pi-kit) — Kit for the Pi coding agent. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [ChrisLasar/pi-sandbox-dev-workflow](https://github.com/ChrisLasar/pi-sandbox-dev-workflow) — Agentic workflow with Pi in sbx sandboxes (German). _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [conoscenza-no/sbx](https://github.com/conoscenza-no/sbx) — Collection of sbx kits. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [craigbojko/sbx-workbench](https://github.com/craigbojko/sbx-workbench) — Claude Code in a sandbox with your own plugins, skills, settings, memory and MCP servers. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [Cu1ii/sbx-configuration](https://github.com/Cu1ii/sbx-configuration) — Layered `sbxenv` configs: shared base, main sandboxes and capability mixins (Chinese). _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [dblock247/sbx-kit-claude](https://github.com/dblock247/sbx-kit-claude) — v3 workload kit with Claude Code, the Ponytail plugin, and Node.js/.NET tooling. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [dblock247/sbx-kit-pi](https://github.com/dblock247/sbx-kit-pi) — Kit for Pi with MQTT Agents and default extensions (subagents, web access, intercom). _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [deliciosoradha/jayah-sbx-kit](https://github.com/deliciosoradha/jayah-sbx-kit) — v3 mixin packaging fail-closed verification skills. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [dinhkim/my-sbx-kit](https://github.com/dinhkim/my-sbx-kit) — Personal sandbox kits. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [dwarakaprasad/agent-sandbox](https://github.com/dwarakaprasad/agent-sandbox) — Create Claude Code sandboxes from a reusable profile without real credentials inside. _Maturity: 0⭐. Security: proxy. Added 2027-01-02, unreviewed._
+- [fivemk/sbx-kits](https://github.com/fivemk/sbx-kits) — v3 t3shell workload kit with T3 Code dependencies, plus mixins. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [freecoder/sbx-maki-rust-template](https://github.com/freecoder/sbx-maki-rust-template) — Project template based on sbx-maki-rust. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [gene1wood/claude-playwright](https://github.com/gene1wood/claude-playwright) — Template extending `claude-code` with Playwright and Chromium for in-sandbox browser access. _Maturity: 1⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [gleison-touch/touch-sbx](https://github.com/gleison-touch/touch-sbx) — Claude Code sandbox with Java 8, Maven, Chromium and Jira/Gerrit/Confluence MCPs, with Nexus access that doesn't expose the password (Portuguese). _Maturity: 0⭐. Security: proxy. Added 2027-01-02, unreviewed._
+- [hakon-engelbrecht-ls/sbx-rex](https://github.com/hakon-engelbrecht-ls/sbx-rex) — Drops you into the sandbox that belongs to the current checkout. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [harshG775/docker-sandbox-kits](https://github.com/harshG775/docker-sandbox-kits) — Opt-in kits, starting with a v3 mixin for the Blood language toolchain. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [hastimal/docker-openclaw-computer-access-lab](https://github.com/hastimal/docker-openclaw-computer-access-lab) — Security lab comparing containers, local and cloud sandboxes and DHI for OpenClaw agents. _Maturity: 1⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [hermesdt/sbx-agy](https://github.com/hermesdt/sbx-agy) — Minimal v3 workload kit for Google Antigravity CLI (agy) with proxy-managed Google OAuth. _Maturity: 0⭐. Security: proxy. Added 2027-01-02, unreviewed._
+- [holygrolli/orca-sbx](https://github.com/holygrolli/orca-sbx) — Orca plugin that launches a sandbox per workspace, Pi-first with selectable kits. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [hugoazevedo-docker/sbx-kit-reference](https://github.com/hugoazevedo-docker/sbx-kit-reference) — Reference kits for DevOps CLIs, .NET SDK, Gradle, Java JDK and Maven. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [HunGarY692571499/agent-harness-docker-computer](https://github.com/HunGarY692571499/agent-harness-docker-computer) — Agent harness with an sbx microVM and a desktop-like web UI (MVP skeleton). _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [inematds/novo-docker](https://github.com/inematds/novo-docker) — Kit and guide to running your AI agent in a sandbox (PT/EN/ES). _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [jdewinne/coder-sbx](https://github.com/jdewinne/coder-sbx) — Sandbox environment running Coder on a single-node k0s cluster. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [JLugagne/perithek](https://github.com/JLugagne/perithek) — sbx wrapper with live network approvals, secrets, folder mounts and instant VM shell. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [jorgepvenegas/pocket-agent](https://github.com/jorgepvenegas/pocket-agent) — Autonomous Pi agents in sandbox microVMs with a mobile-first PWA and Rex remote access. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [josephthf/sbx-harness-kits](https://github.com/josephthf/sbx-harness-kits) — More agent harnesses packaged as sbx kits. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [kaathewise/pi-sandbox](https://github.com/kaathewise/pi-sandbox) — Lean setup for Pi in sandboxes with Herdr-based subagents. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [mijohansen/sbxkits](https://github.com/mijohansen/sbxkits) — Collection of sbx kits. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [miran248/multica-sandbox](https://github.com/miran248/multica-sandbox) — One sandbox per run with Pi inside: launcher, pinned harness image, specs and ADRs. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [mumez/st-sbx-kit](https://github.com/mumez/st-sbx-kit) — Run st in a sandbox. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [ngyuki-sandbox/docker-sbx](https://github.com/ngyuki-sandbox/docker-sbx) — Hands-on notes verifying sbx behaviour (Japanese). _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [ngyuki/sbx-claude-channel](https://github.com/ngyuki/sbx-claude-channel) — stdio MCP server letting host Claude Code message an interactive Claude Code inside a sandbox. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [Nikcio-labs/sandy](https://github.com/Nikcio-labs/sandy) — Desktop app for Docker Sandboxes. _Maturity: 5⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [nimeji/sbx-templates](https://github.com/nimeji/sbx-templates) — Claude and Codex template Dockerfiles with a build script. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [oskarskog/pi-sbx](https://github.com/oskarskog/pi-sbx) — Template and agent kit for the Pi coding agent. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [p-hebert/sbx-tools](https://github.com/p-hebert/sbx-tools) — Host-controlled CLI for agent sandboxes: creation, optional T3 Code UI, Git transfer and agent config. _Maturity: 1⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [pawelbbdrozd/sbx-kits](https://github.com/pawelbbdrozd/sbx-kits) — Collection of sbx kits. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [qw3r/pi-sbx-kit](https://github.com/qw3r/pi-sbx-kit) — Kit based on `sbx/shell` with Node.js for pi-sbx. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [rna2take/SbxMenu](https://github.com/rna2take/SbxMenu) — macOS menu-bar app to approve sandbox network requests and temporary AWS credentials via MCP (Japanese). _Maturity: 0⭐. Security: proxy. Added 2027-01-02, unreviewed._
+- [sahmadrizwan-blip/ple-pe-harness](https://github.com/sahmadrizwan-blip/ple-pe-harness) — Physical-Engineering Last Exam benchmark harness with sbx runners. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [seanh/opencode-state](https://github.com/seanh/opencode-state) — Mixin that keeps OpenCode state in a volume so it survives sandbox removal. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [shelajev/ibm-bob-sbx-kit](https://github.com/shelajev/ibm-bob-sbx-kit) — Community kit to run IBM Bob Shell on a local project. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [siba-dev/warden](https://github.com/siba-dev/warden) — Terminal UI to launch and manage agent sandboxes from saved profiles. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [sidequestboy/sbx-kit-pi-deepseek](https://github.com/sidequestboy/sbx-kit-pi-deepseek) — Kit for Pi running DeepSeek. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [sk-shiven/Project_Ironcage](https://github.com/sk-shiven/Project_Ironcage) — AI governance and red-team harness built on sbx. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [Teko012/docker-sbx-kits](https://github.com/Teko012/docker-sbx-kits) — Collection of sbx kits. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [tomhoad/pi-sbx](https://github.com/tomhoad/pi-sbx) — Sandbox for Pi built on sbx. _Maturity: 1⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [ton-An/my-sbx-setup](https://github.com/ton-An/my-sbx-setup) — Experimental personal sbx setup. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [tosun-si/gcp-sandbox-kits](https://github.com/tosun-si/gcp-sandbox-kits) — Kits plus a host-side token broker for BigQuery and GCS without long-lived credentials in the microVM. _Maturity: 2⭐. Security: proxy. Added 2027-01-02, unreviewed._
+- [tutros/lathe](https://github.com/tutros/lathe) — Software factory handing issues to agents in sandboxes, reviewing their work and opening PRs. Built on sbxm. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [zubtsov/docker-sbx-my-pi](https://github.com/zubtsov/docker-sbx-my-pi) — Minimal v3 kit (kind: set) for Pi based on `sbx/pi`. _Maturity: 1⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [zubtsov/docker-sbx-pi-web](https://github.com/zubtsov/docker-sbx-pi-web) — v3 mixin that pre-installs @agegr/pi-web in a Pi sandbox. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
 
 ## sbx Cheatsheet
 
