@@ -914,6 +914,7 @@ Adjacent Docker resources commonly used with Docker Sandboxes.
 - [tutros/lathe](https://github.com/tutros/lathe) — Software factory handing issues to agents in sandboxes, reviewing their work and opening PRs. Built on sbxm. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
 - [zubtsov/docker-sbx-my-pi](https://github.com/zubtsov/docker-sbx-my-pi) — Minimal v3 kit (kind: set) for Pi based on `sbx/pi`. _Maturity: 1⭐. Security: n/a. Added 2027-01-02, unreviewed._
 - [zubtsov/docker-sbx-pi-web](https://github.com/zubtsov/docker-sbx-pi-web) — v3 mixin that pre-installs @agegr/pi-web in a Pi sandbox. _Maturity: 0⭐. Security: n/a. Added 2027-01-02, unreviewed._
+- [wildcircuits/sbx-config](https://github.com/wildcircuits/sbx-config) — Docker sandbox (sbx) config for OpenCode with local LiteLLM and SearXNG; credentials kept on the host and injected via the sbx credential proxy. _Maturity: 0⭐, no releases. Security: proxy. Auto-added 2027-01-02, unreviewed._
 
 ## sbx Cheatsheet
 
